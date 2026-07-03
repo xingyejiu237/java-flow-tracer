@@ -74,8 +74,8 @@ Use Markdown nested lists. **Do not** use code blocks (```` ` ```), otherwise an
 - Expand **all key self-written methods** (non-framework, non-library) under each HTTP endpoint, indentation indicates nesting level
 - Each method name uses a Markdown anchor link `[methodName](#anchor)` jumping to "Business Logic" details below
 - Third-party tool calls (OSS upload, AI APIs, video frame extraction) are NOT separate nodes — they belong inside the self-written methods that invoke them
-- If a self-written method calls another self-written method, indent further in the tree
-- **Note**: Anchor links inside code blocks are rendered as plain text and won't work, so the mainline MUST use list format, not code blocks
+- **Note**: If a self-written method calls another self-written method, indent further in the tree
+- Anchor links inside code blocks are rendered as plain text and won't work, so the mainline MUST use list format, not code blocks
 
 **SQL node rules**:
 - SQL queries in Mapper XML are listed as independent nodes in the mainline tree, since they are the first stop in the data flow
